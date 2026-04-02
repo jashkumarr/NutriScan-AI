@@ -1,0 +1,7 @@
+{
+  "name": "NutriScan AI",
+  "description": "Professional AI-powered food nutrition scanner and analysis tool.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
